@@ -1,0 +1,135 @@
+@import "tailwindcss";
+
+@theme {
+  --color-primary: #1A2B4C;
+  --color-primary-dark: #0F1A2E;
+  --color-accent: #FF8C00;
+  --color-accent-hover: #E67E00;
+  --color-text-dark: #41444B;
+  --color-text-light: #FFFFFF;
+  
+  --font-sans: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, "Noto Sans", sans-serif;
+}
+
+:root {
+  --primary: #1A2B4C;
+  --primary-dark: #0F1A2E;
+  --accent: #FF8C00;
+  --accent-hover: #E67E00;
+}
+
+@utility bg-primary {
+  background-color: #1A2B4C;
+}
+
+@utility bg-primary-dark {
+  background-color: #0F1A2E;
+}
+
+@utility bg-accent {
+  background-color: #FF8C00;
+}
+
+@utility text-accent {
+  color: #FF8C00;
+}
+
+@utility text-primary {
+  color: #1A2B4C;
+}
+
+@utility text-text-dark {
+  color: #41444B;
+}
+
+@utility border-accent {
+  border-color: #FF8C00;
+}
+
+body {
+  background: white;
+  color: var(--color-text-dark);
+  -webkit-font-smoothing: antialiased;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-weight: 700;
+}
+
+h1 {
+  font-size: 2.25rem;
+}
+
+h2 {
+  font-size: 1.875rem;
+}
+
+h3 {
+  font-size: 1.5rem;
+}
+
+h4 {
+  font-size: 1.25rem;
+}
+
+@media (min-width: 768px) {
+  h1 { font-size: 3rem; }
+  h2 { font-size: 2.25rem; }
+  h3 { font-size: 1.875rem; }
+  h4 { font-size: 1.5rem; }
+}
+
+@media (min-width: 1024px) {
+  h1 { font-size: 3.75rem; }
+  h2 { font-size: 3rem; }
+  h3 { font-size: 2.25rem; }
+  h4 { font-size: 1.875rem; }
+}
+
+.container-custom {
+  max-width: 1140px;
+  margin-left: auto;
+  margin-right: auto;
+  padding-left: 1rem;
+  padding-right: 1rem;
+}
+
+.section-padding {
+  padding-top: 4rem;
+  padding-bottom: 4rem;
+}
+
+@media (min-width: 768px) {
+  .section-padding {
+    padding-top: 6rem;
+    padding-bottom: 6rem;
+  }
+}
+
+@media (min-width: 1024px) {
+  .section-padding {
+    padding-top: 8rem;
+    padding-bottom: 8rem;
+  }
+}
+
+.dotted-pattern {
+  background-image: radial-gradient(circle, rgba(255, 255, 255, 0.1) 1px, transparent 1px);
+  background-size: 20px 20px;
+}
+
+.hover\:bg-accent-hover:hover {
+  background-color: #E67E00;
+}
+
+.hover\:text-accent:hover {
+  color: #FF8C00;
+}
+
+.hover\:bg-accent:hover {
+  background-color: #FF8C00;
+}
+
+.hover\:bg-primary-dark:hover {
+  background-color: #0F1A2E;
+}
